@@ -2,7 +2,10 @@
   <section>
     <h2>{{ copy.confessionsTitle }}</h2>
     <ol>
-      <li v-for="confession in copy.confessions" :key="confession">{{ confession }}</li>
+      <li v-for="(confession, index) in copy.confessions" :key="confession">
+        {{ confession }}
+        <span v-if="index === copy.confessions.length - 1" class="real-cats">{{ copy.realCats }}</span>
+      </li>
     </ol>
   </section>
 </template>
@@ -36,5 +39,27 @@ ol {
 
 li + li {
   margin-top: 1.1rem;
+}
+
+@media print {
+  .real-cats {
+    display: none;
+  }
+
+  section {
+    padding-block: 0;
+    background: none;
+    color: var(--ink);
+  }
+
+  h2 {
+    max-width: none;
+    font-size: 1.5rem;
+  }
+
+  ol {
+    margin: 1rem 0 0;
+    font-size: 1rem;
+  }
 }
 </style>

@@ -12,6 +12,7 @@
         <figure v-if="evidence">
           <div class="evidence">
             <img
+              :key="reconnections"
               :src="evidence.image"
               :srcset="`${evidence.image} 1600w, ${evidence.largeImage} 3200w`"
               sizes="min(94vw, 150vh)"
@@ -32,6 +33,7 @@
 <script setup lang="ts">
 import { projects } from '../content'
 import { copy } from '../locale'
+import { reconnections } from '../online'
 
 defineProps<{ hired: boolean }>()
 </script>
@@ -121,6 +123,28 @@ figcaption {
 @media (max-width: 760px) {
   li {
     grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  li {
+    break-inside: avoid;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  h3 a::after {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.75rem;
+    letter-spacing: 0;
+    content: attr(href);
+  }
+
+  figure {
+    display: none;
   }
 }
 </style>

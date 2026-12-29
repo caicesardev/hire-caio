@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 -12 640 490">
+  <filter id="shaky-hand">
+    <feTurbulence type="turbulence" baseFrequency="0.018" numOctaves="2" seed="4" />
+    <feDisplacementMap in="SourceGraphic" scale="11" />
+  </filter>
+  <g filter="url(#shaky-hand)" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 30l-14 44M150 60l-14 44M250 15l-14 44M365 40l-14 44M470 20l-14 44M570 55l-14 44M95 150l-14 44M520 150l-14 44M600 210l-14 44M40 260l-14 44" />
+    <path d="M235 260 240 138l50 40h50l52-38 2 122z" fill="#fff" />
+    <path d="M262 212l30-14M368 212l-32-14" />
+    <circle cx="282" cy="228" r="7" fill="#000" />
+    <circle cx="348" cy="228" r="7" fill="#000" />
+    <path d="M282 240v26" stroke-width="4" />
+    <path d="M302 254q14-13 27 0" />
+    <path d="M140 262h350l-28 170H168z" fill="#ddd" />
+    <path d="M140 262l-48 44M490 262l52 40" stroke-width="9" />
+    <g fill="#000" stroke="none" font-family="Comic Sans MS, cursive" font-size="32" font-weight="700" text-anchor="middle">
+      <text x="315" y="338">WILL CENTRE</text>
+      <text x="315" y="388">DIVS FOR TUNA</text>
+    </g>
+  </g>
+</svg>

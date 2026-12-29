@@ -60,4 +60,10 @@ defineProps<{ hired: boolean }>()
     display: none;
   }
 }
+
+@media print {
+  .bar {
+    display: none;
+  }
+}
 </style>

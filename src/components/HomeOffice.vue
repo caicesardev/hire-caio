@@ -4,14 +4,14 @@
       <h2>{{ copy.officeTitle }}</h2>
       <ul>
         <li v-for="colleague in staff" :key="colleague.id">
-          <img :src="colleague.photo" :alt="copy.staff[colleague.id].description" width="768" height="768" loading="lazy">
+          <img :key="reconnections" :src="colleague.photo" :alt="copy.staff[colleague.id].description" width="768" height="768" loading="lazy">
           <p>{{ copy.staff[colleague.id].job }}</p>
         </li>
       </ul>
     </template>
 
     <figure v-else>
-      <img :src="witness.photo" :alt="copy.staff[witness.id].description" width="768" height="768">
+      <img :key="reconnections" :src="witness.photo" :alt="copy.staff[witness.id].description" width="768" height="768">
       <figcaption>
         <span>{{ copy.meme[0] }}</span>
         <span>{{ copy.meme[1] }}</span>
@@ -23,6 +23,7 @@
 <script setup lang="ts">
 import { staff, witness } from '../content'
 import { copy } from '../locale'
+import { reconnections } from '../online'
 
 defineProps<{ hired: boolean }>()
 </script>
@@ -98,6 +99,12 @@ figcaption span:last-child {
 
   li:nth-child(n) {
     margin-top: 0;
+  }
+}
+
+@media print {
+  section {
+    display: none;
   }
 }
 </style>

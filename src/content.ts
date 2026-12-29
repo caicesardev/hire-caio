@@ -3,6 +3,7 @@ import secretProjectLarge from './assets/indomable-large.webp'
 import secretProject from './assets/indomable.webp'
 import reviewCat from './assets/review.webp'
 import standUpCats from './assets/stand-up.webp'
+import { projectLinks } from './links'
 import type { Copy } from './locales/en'
 
 export interface Project {
@@ -18,9 +19,9 @@ export interface Colleague {
 
 export const projects: Project[] = [
   { id: 'obehotel' },
-  { id: 'kiosk', link: 'https://pe-touch-screen.efimatica.com' },
-  { id: 'teselia', link: 'https://teselia.caicesardev.com' },
-  { id: 'agam', link: 'https://agamgirona.cat' },
+  { id: 'kiosk', link: projectLinks.kiosk },
+  { id: 'teselia', link: projectLinks.teselia },
+  { id: 'agam', link: projectLinks.agam },
   { id: 'indomable', evidence: { image: secretProject, largeImage: secretProjectLarge } },
 ]
 

@@ -3,11 +3,32 @@ export const en = {
   languages: 'Languages',
   noSignal: 'No service',
   greeting: (company?: string) => company ? `Hi ${company}.` : 'Hi.',
+  greetingMyself: 'Hi, me.',
   pitch: {
     hired: 'I\'m a frontend developer from Hostalric, a town you\'d need a map for. I make Vue apps and I like the boring bits, like phone number fields.',
     unhired: 'Oh. OK. The page has lost its signal, its fonts and most of its self-esteem. Everything it says about me is still true.',
   },
+  backDoor: {
+    question: 'Looking for the back door?',
+    answer: 'There is only a cat, and he does not have the keys.',
+    guard: 'security',
+  },
+  offline: {
+    pitch: 'This time it was not me. Your internet is gone. I will be back when it is.',
+    caption: 'me, without wifi',
+  },
+  printed: 'You printed me. Now you have to hire me.',
+  noscript: {
+    punchline: 'You switched JavaScript off. Respect. I make a living from it.',
+    explanation: 'There is a much sillier version of this page if you turn it back on. This one works too, because it should.',
+  },
+  devtools: {
+    greeting: 'Looking for bugs? They are listed under "Before you find out yourselves".',
+    hire: 'hire',
+    fire: 'fire',
+  },
   cat: {
+    smallHours: 'I can\'t sleep either',
     hired: {
       caption: 'me, if you hire me (fully remote)',
       description: 'Badly drawn cat with sunglasses working on a laptop from a beach chair.',
@@ -69,8 +90,9 @@ export const en = {
     'I have a bit over 3 years of experience. If your ad says "3 to 5", I am the 3.',
     'My English is a Cambridge B2. I can defend a pull request in it. The jokes are still in beta.',
     'Most of my automated tests live in my own projects, where nobody can stop me.',
-    'I built this page with Claude Code. It also drew the cat, which explains the cat. The real ones are below.',
+    'I built this page with Claude Code. It also drew the cat, which explains the cat.',
   ],
+  realCats: 'The real ones are below.',
   officeTitle: 'Meet the home office',
   staff: {
     review: {
@@ -87,8 +109,8 @@ export const en = {
     },
   },
   meme: ['The cat saw', 'what you did'],
-  goodbye: { hired: 'So, Monday?', unhired: 'OK. Bye, then.' },
+  goodbye: { hired: 'So, Monday?', monday: 'Today, then?', unhired: 'OK. Bye, then.' },
   contact: { email: 'Write to me at', github: 'My code is on', linkedin: 'and my serious face is on' },
 }
 
-export type Copy = typeof en
+export type Copy = Omit<typeof en, 'noscript'>

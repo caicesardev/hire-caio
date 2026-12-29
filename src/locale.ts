@@ -6,7 +6,7 @@ import { pt } from './locales/pt'
 
 const DEFAULT_LOCALE = 'en'
 
-const copies: Record<string, Copy> = { en, es, ca, 'pt-BR': pt }
+export const copies: Record<string, Copy> = { en, es, ca, 'pt-BR': pt }
 
 export const locales = [
   { code: 'en', label: 'EN', name: 'English' },

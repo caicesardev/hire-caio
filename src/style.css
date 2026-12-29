@@ -71,3 +71,49 @@ a:hover {
   outline: var(--line) solid var(--ink);
   outline-offset: 4px;
 }
+
+.noscript {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.noscript h1 {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.noscript img {
+  width: min(100%, 26rem);
+  height: auto;
+}
+
+.noscript .punchline {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.noscript h2 {
+  margin-top: 1rem;
+}
+
+.noscript ul,
+.noscript ol {
+  display: grid;
+  gap: 1rem;
+  padding-left: 1.5rem;
+}
+
+@media print {
+  :root[data-signal='none'] {
+    --melt: 1979;
+    --section: 1.5rem;
+  }
+
+  html {
+    font-size: 14px;
+  }
+}

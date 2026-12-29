@@ -1,15 +1,17 @@
 <template>
   <footer>
-    <p class="last-words">{{ hired ? copy.goodbye.hired : copy.goodbye.unhired }}</p>
+    <p class="last-words">{{ farewell(hired) }}</p>
     <p>
-      {{ copy.contact.email }} <a href="mailto:caicesardev@gmail.com">caicesardev@gmail.com</a>.
-      {{ copy.contact.github }} <a href="https://github.com/caicesardev">GitHub</a> {{ copy.contact.linkedin }}
-      <a href="https://linkedin.com/in/caicesardev">LinkedIn</a>.
+      {{ copy.contact.email }} <a :href="contactLinks.email">caicesardev@gmail.com</a>.
+      {{ copy.contact.github }} <a :href="contactLinks.github">GitHub</a> {{ copy.contact.linkedin }}
+      <a :href="contactLinks.linkedin">LinkedIn</a>.
     </p>
   </footer>
 </template>
 
 <script setup lang="ts">
+import { farewell } from '../farewell'
+import { contactLinks } from '../links'
 import { copy } from '../locale'
 
 defineProps<{ hired: boolean }>()
@@ -26,5 +28,15 @@ footer {
 .last-words {
   font: 400 clamp(1.6rem, 7.4vw, 8rem) / 1 var(--display);
   font-variation-settings: 'YEAR' var(--melt);
+}
+
+@media print {
+  .last-words {
+    display: none;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+  }
 }
 </style>

@@ -5,11 +5,28 @@ export const ca: Copy = {
   languages: 'Idiomes',
   noSignal: 'Sense servei',
   greeting: company => company ? `Hola, ${company}.` : 'Hola.',
+  greetingMyself: 'Hola, jo.',
   pitch: {
     hired: 'Faig frontend des d’Hostalric, un poble que haureu de buscar al mapa. Faig apps amb Vue i m’agrada la part avorrida, com els camps de telèfon.',
     unhired: 'Ah. D’acord. La pàgina s’ha quedat sense cobertura, sense fonts i gairebé sense autoestima. Tot el que diu de mi continua sent veritat.',
   },
+  backDoor: {
+    question: 'Buscàveu la porta del darrere?',
+    answer: 'Només hi ha un gat, i no té les claus.',
+    guard: 'seguretat',
+  },
+  offline: {
+    pitch: 'Aquesta vegada no he estat jo. Us heu quedat sense internet. Torno quan torni.',
+    caption: 'jo, sense wifi',
+  },
+  printed: 'M’heu imprès. Ara m’heu de contractar.',
+  devtools: {
+    greeting: 'Busqueu errors? Són a «Abans que ho descobriu vosaltres».',
+    hire: 'contractar',
+    fire: 'acomiadar',
+  },
   cat: {
+    smallHours: 'jo tampoc dormo',
     hired: {
       caption: 'jo, si em contracteu (en remot)',
       description: 'Gat mal dibuixat, amb ulleres de sol, treballant amb un portàtil en una gandula.',
@@ -71,8 +88,9 @@ export const ca: Copy = {
     'Tinc una mica més de 3 anys d’experiència. Si la vostra oferta diu «de 3 a 5», jo soc el 3.',
     'El meu anglès és un B2 de Cambridge. Em serveix per defensar una pull request. Els acudits encara són en beta.',
     'Gairebé tots els meus tests automàtics viuen als meus projectes, on ningú m’ho pot impedir.',
-    'He fet aquesta pàgina amb Claude Code. També va dibuixar el gat, i això explica el gat. Els de veritat són més avall.',
+    'He fet aquesta pàgina amb Claude Code. També va dibuixar el gat, i això explica el gat.',
   ],
+  realCats: 'Els de veritat són més avall.',
   officeTitle: 'Us presento l’oficina',
   staff: {
     review: {
@@ -89,6 +107,6 @@ export const ca: Copy = {
     },
   },
   meme: ['El gat ha vist', 'el que has fet'],
-  goodbye: { hired: 'Doncs, dilluns?', unhired: 'D’acord. Adéu.' },
+  goodbye: { hired: 'Doncs, dilluns?', monday: 'Avui?', unhired: 'D’acord. Adéu.' },
   contact: { email: 'Escriviu-me a', github: 'El meu codi és a', linkedin: 'i la meva cara seriosa, a' },
 }

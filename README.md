@@ -15,6 +15,8 @@ pnpm dev
 
 The copy lives in `src/locales`, in English, Spanish, Catalan and Brazilian Portuguese. English is the default; `?lang=es`, `?lang=ca` and `?lang=pt-BR` pick the others. The greeting comes from the URL: `/airalo` says "Hi Airalo." and `/` says "Hi."
 
+Some things are hidden for people who look: open the console, turn JavaScript off, print the page, unplug the wifi, try `/wp-admin`, visit at 3 in the morning or annoy the cat. The version without JavaScript is written at build time by `noscript.ts`, from the same English copy.
+
 `pnpm run deploy` builds the page and publishes it to Cloudflare Workers.
 
 ## Licence

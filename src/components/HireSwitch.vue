@@ -95,4 +95,10 @@ p {
     transition: none;
   }
 }
+
+@media print {
+  .hire {
+    display: none;
+  }
+}
 </style>

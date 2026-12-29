@@ -5,11 +5,28 @@ export const es: Copy = {
   languages: 'Idiomas',
   noSignal: 'Sin servicio',
   greeting: company => company ? `Hola, ${company}.` : 'Hola.',
+  greetingMyself: 'Hola, yo.',
   pitch: {
     hired: 'Hago frontend desde Hostalric, un pueblo que tendréis que buscar en el mapa. Hago apps con Vue y me gusta lo aburrido, como los campos de teléfono.',
     unhired: 'Ah. Vale. La página se ha quedado sin cobertura, sin fuentes y casi sin autoestima. Todo lo que dice de mí sigue siendo verdad.',
   },
+  backDoor: {
+    question: '¿Buscabais la puerta de atrás?',
+    answer: 'Solo hay un gato, y no tiene las llaves.',
+    guard: 'seguridad',
+  },
+  offline: {
+    pitch: 'Esta vez no he sido yo. Os habéis quedado sin internet. Vuelvo cuando vuelva.',
+    caption: 'yo, sin wifi',
+  },
+  printed: 'Me habéis impreso. Ahora tenéis que contratarme.',
+  devtools: {
+    greeting: '¿Buscando errores? Están en «Antes de que lo descubráis vosotros».',
+    hire: 'contratar',
+    fire: 'despedir',
+  },
   cat: {
+    smallHours: 'yo tampoco duermo',
     hired: {
       caption: 'yo, si me contratáis (en remoto)',
       description: 'Gato mal dibujado, con gafas de sol, trabajando con un portátil en una tumbona.',
@@ -71,8 +88,9 @@ export const es: Copy = {
     'Tengo algo más de 3 años de experiencia. Si vuestra oferta dice «de 3 a 5», yo soy el 3.',
     'Mi inglés es un B2 de Cambridge. Me da para defender una pull request. Los chistes siguen en beta.',
     'Casi todos mis tests automáticos viven en mis proyectos, donde nadie puede impedírmelo.',
-    'He hecho esta página con Claude Code. También dibujó el gato, y eso explica el gato. Los de verdad están más abajo.',
+    'He hecho esta página con Claude Code. También dibujó el gato, y eso explica el gato.',
   ],
+  realCats: 'Los de verdad están más abajo.',
   officeTitle: 'Os presento la oficina',
   staff: {
     review: {
@@ -89,6 +107,6 @@ export const es: Copy = {
     },
   },
   meme: ['El gato vio', 'lo que hiciste'],
-  goodbye: { hired: '¿El lunes?', unhired: 'Vale. Pues adiós.' },
+  goodbye: { hired: '¿El lunes?', monday: '¿Hoy?', unhired: 'Vale. Pues adiós.' },
   contact: { email: 'Escribidme a', github: 'Mi código está en', linkedin: 'y mi cara seria, en' },
 }
