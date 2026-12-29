@@ -1,0 +1,73 @@
+@font-face {
+  font-family: 'Climate Crisis Variable';
+  font-display: swap;
+  src: url('@fontsource-variable/climate-crisis/files/climate-crisis-latin-year-normal.woff2') format('woff2-variations');
+}
+
+:root {
+  --page: #ff8fc6;
+  --ink: #16120f;
+  --shout: #e3240f;
+  --sticker: #ffe14a;
+  --paper: #fff;
+  --display: 'Climate Crisis Variable', Impact, sans-serif;
+  --text: 'Familjen Grotesk Variable', 'Trebuchet MS', sans-serif;
+  --hand: 'Reenie Beanie', 'Comic Sans MS', cursive;
+  --melt: 1979;
+  --line: 0.21rem;
+  --edge: clamp(1rem, 4vw, 3.5rem);
+  --section: clamp(3rem, 5vw, 4rem);
+}
+
+:root[data-signal='none'] {
+  --page: #fff;
+  --ink: #000;
+  --shout: #000;
+  --sticker: #ddd;
+  --text: 'Times New Roman', Times, serif;
+  --hand: 'Times New Roman', Times, serif;
+  --melt: 2050;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  background: var(--page);
+  color: var(--ink);
+  font: 500 max(118.75%, min(1.1875vw, 2.1vh))/1.4 var(--text);
+}
+
+h2 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 0.16rem;
+  text-underline-offset: 0.16rem;
+}
+
+a:hover {
+  background: var(--ink);
+  color: var(--page);
+}
+
+:root[data-signal='none'] a:not(:hover) {
+  color: #00e;
+  text-decoration-thickness: 1px;
+}
+
+:focus-visible {
+  outline: var(--line) solid var(--ink);
+  outline-offset: 4px;
+}
